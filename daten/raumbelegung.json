@@ -25,8 +25,33 @@
     "status": "gesperrt"
   },
   {
+    "von": "2026-12-15",
+    "bis": "2026-12-15",
+    "status": "angefragt"
+  },
+  {
     "von": "2027-01-19",
     "bis": "2027-01-19",
+    "status": "angefragt"
+  },
+  {
+    "von": "2027-02-16",
+    "bis": "2027-02-16",
+    "status": "angefragt"
+  },
+  {
+    "von": "2027-03-16",
+    "bis": "2027-03-16",
+    "status": "angefragt"
+  },
+  {
+    "von": "2027-04-20",
+    "bis": "2027-04-20",
+    "status": "angefragt"
+  },
+  {
+    "von": "2027-05-18",
+    "bis": "2027-05-18",
     "status": "angefragt"
   }
 ]
