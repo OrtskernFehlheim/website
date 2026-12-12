@@ -30,6 +30,11 @@
     "status": "angefragt"
   },
   {
+    "von": "2026-12-16",
+    "bis": "2026-12-31",
+    "status": "gesperrt"
+  },
+  {
     "von": "2027-01-19",
     "bis": "2027-01-19",
     "status": "angefragt"
